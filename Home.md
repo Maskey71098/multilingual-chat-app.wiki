@@ -1,1 +1,1 @@
-# Welcome to the multilingual-chat-app wiki!
+# Welcome to the Multilingual-Chat-App wiki!
