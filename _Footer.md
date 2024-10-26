@@ -1,1 +1,1 @@
-Developed by Team Bug Buster 2024
+©Developed by Team Bug Buster 2024.
