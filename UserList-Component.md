@@ -5,7 +5,7 @@ The UserList component renders a single user in a formatted list item that conta
 * A user avatar (profile picture).
 * The username of the user.
 * The last message exchanged with that user, or a prompt to "Start conversation here!" if no message history exists.
-### Core Functionalities
+# Core Functionalities
 * Avatar Rendering:
 The component checks if the user object has a nested avatar property and displays the provided avatar image. If no avatar is available, it falls back to a default image (./avatar.png).
 * Username Display:
