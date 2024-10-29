@@ -1,5 +1,12 @@
 # Update Profile Modal
 The update profile modal provides a means for users to update their profile information which includes username and avatar.
+### Imports used:
+* React and Hooks : useState
+* Bootstrap Components : Button, Form, Row
+* CSS styles : Bootstrap
+* Formik : Form handling
+* Yup : For schema-based form validation
+* Firebase Auth, Firestore, Storage : Authentication and storage functions from firebase
 # Core Functionalities:
 ### Accessing Update Profile Modal
 * Users can view the Update Profile Modal by clicking the user-pen icon on the top-left of their chat page UI.
