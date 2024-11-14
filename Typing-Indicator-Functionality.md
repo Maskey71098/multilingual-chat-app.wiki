@@ -20,7 +20,7 @@ UI: In the chat interface, this little animated indicator appears as "User is ty
 
 **Listen for Other Users' Typing Status:** Firebase notifies other users about the typing status and decides internally whether to show a typing indicator in their chat interface.
 
-## Form Validation Rules: No explicit form validation is needed for typing status detection, as it depends on real-time events (key presses and pauses).
+**Form Validation Rules:** No explicit form validation is needed for typing status detection, as it depends on real-time events (key presses and pauses).
 
 ## Process Flow for Updates of Typing Indicator:
 
