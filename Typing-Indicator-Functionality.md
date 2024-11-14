@@ -19,3 +19,12 @@ UI: In the chat interface, this little animated indicator appears as "User is ty
 **User Stops Typing:** The flag of typing status is set to false when the user stops typing or on every input submit.
 
 **Listen for Other Users' Typing Status:** Firebase notifies other users about the typing status and decides internally whether to show a typing indicator in their chat interface.
+
+## Form Validation Rules: No explicit form validation is needed for typing status detection, as it depends on real-time events (key presses and pauses).
+
+## Process Flow for Updates of Typing Indicator:
+
+* **Start Typing:** A key press dispatches the action setTypingStatus true in order to update the typed status to Firebase.
+* **Debounce and Timeout:** A debounce function delays status updates so that they don't happen when the user is rapidly typing. After an extremely brief period of inactivity, it sends setTypingStatus(false).
+* **Setup Updates:** All clients in the chat listen for changes inside of Firebase. If a typing status is true, the Typing Indicator UI displays; if false, the UI conceals itself.
+* **Error Handling:** The try-catch block handles errors from Firebase connectivity in such a way that if it fails to give the real-time status update mechanism, it will degrade gracefully.
